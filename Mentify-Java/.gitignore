@@ -1,0 +1,19 @@
+# Build output
+target/
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Secrets and local configuration - never commit
+.env
+*.pem
+application-local.properties
+
+# Logs
+*.log
+logs/

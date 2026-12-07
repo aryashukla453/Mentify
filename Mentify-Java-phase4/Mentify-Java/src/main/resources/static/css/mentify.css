@@ -1,0 +1,49 @@
+/* Mentify theme: blue and white, derived from the approved synopsis presentation */
+:root {
+    --mentify-primary: #418ab3;
+    --mentify-navy: #1f3a6e;
+    --mentify-light: #eef5fa;
+    --mentify-text: #2b4a63;
+}
+
+body { color: var(--mentify-text); background-color: #fff; }
+
+.text-mentify { color: var(--mentify-primary); }
+
+.mentify-navbar { background-color: var(--mentify-navy); }
+
+.mentify-hero {
+    background: linear-gradient(135deg, var(--mentify-primary), var(--mentify-navy));
+}
+
+.mentify-card {
+    border: 1px solid #d5e4ef;
+    border-top: 4px solid var(--mentify-primary);
+    background-color: var(--mentify-light);
+}
+
+.btn-mentify {
+    background-color: var(--mentify-primary);
+    border-color: var(--mentify-primary);
+    color: #fff;
+}
+.btn-mentify:hover, .btn-mentify:focus {
+    background-color: var(--mentify-navy);
+    border-color: var(--mentify-navy);
+    color: #fff;
+}
+
+.mentify-footer { background-color: var(--mentify-light); color: var(--mentify-text); }
+
+/* Keyboard users get a visible focus ring */
+a:focus-visible, button:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+
+/* ---- Phase 4: profiles, discovery, recommendations ---- */
+.skill-badge { background-color: #e1eef7; color: var(--mentify-navy); font-weight: 500; border: 1px solid #c5dcec; }
+.pre-line { white-space: pre-line; }
+.mentor-card { border: 1px solid #d5e4ef; transition: box-shadow .15s ease; }
+.mentor-card:hover { box-shadow: 0 .4rem 1rem rgba(31, 58, 110, .15); }
+.avatar-circle { width: 48px; height: 48px; border-radius: 50%; background: var(--mentify-primary); color: #fff;
+    display: inline-flex; align-items: center; justify-content: center; font-weight: 700; flex: 0 0 48px; }
+.match-badge { font-size: 1.1rem; background-color: var(--mentify-navy); }
+.skill-checklist { max-height: 14rem; overflow-y: auto; border: 1px solid #ced4da; border-radius: .375rem; padding: .75rem; }

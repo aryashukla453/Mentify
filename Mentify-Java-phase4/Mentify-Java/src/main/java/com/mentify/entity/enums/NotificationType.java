@@ -1,0 +1,8 @@
+package com.mentify.entity.enums;
+
+/** Kinds of in-app notifications. */
+public enum NotificationType {
+    CONNECTION_REQUEST, CONNECTION_ACCEPTED, CONNECTION_REJECTED,
+    BOOKING_REQUESTED, BOOKING_CONFIRMED, BOOKING_REJECTED, BOOKING_CANCELLED,
+    SESSION_REMINDER, NEW_MESSAGE, REVIEW_RECEIVED
+}
